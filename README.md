@@ -18,8 +18,7 @@ This is extracted and genericized from a real multi-project setup. The specific 
 
 ## Requirements
 
-- **Claude Code v2.1.271 or later** (`claude --version`). The Explore override relies on `omitClaudeMd` (added in v2.1.271 — older versions silently ignore it and load your whole PM prompt into every search), and older releases let `CLAUDE_CODE_SUBAGENT_MODEL` override the gate agents' pinned models.
-- **v2.1.277+ recommended** — the first release that reads `AGENTS.md` directly.
+- **Claude Code v2.1.354 or later** (`claude --version`), the first release that runs Opus 5.6 and Sonnet 5.6. The Explore override relies on `omitClaudeMd` (added in v2.1.271 — older versions silently ignore it and load your whole PM prompt into every search), and older releases let `CLAUDE_CODE_SUBAGENT_MODEL` override the gate agents' pinned models.
 - Python 3 only if you want to run the validator: `pip install -r requirements.txt && python scripts/validate.py`.
 - Node 22+, full FFmpeg (with `ffprobe`) and Playwright Chromium, only needed for `/promo`.
 
@@ -33,12 +32,12 @@ This is extracted and genericized from a real multi-project setup. The specific 
 3. Fill in the placeholders in `CLAUDE.md` (search for `<…>`):
    - `<WORKSPACE_ROOT>` — the folder containing your projects, e.g. `~/dev/Projects`.
    - `<YOUR_NAME>` — how you want to be addressed in reports.
-   - Model IDs — verify current model IDs/names for your account; the ones here (`claude-opus-5-5`, `claude-sonnet-5`, etc.) will drift over time.
+   - Model IDs — verify current model IDs/names for your account; the ones here (`claude-opus-5-6`, `claude-sonnet-5-6`, etc.) will drift over time.
 4. (Optional) Set a default sub-agent model in `~/.claude/settings.json`:
    ```json
    {
      "env": {
-       "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5"
+       "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5-6"
      }
    }
    ```
