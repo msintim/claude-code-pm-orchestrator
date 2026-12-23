@@ -34,8 +34,8 @@ test('every references/*.md and scripts/*.mjs path mentioned in SKILL.md exists'
   for (const ref of ['plan', 'capture', 'compose', 'deliver']) assert.ok(mentioned.has(`references/${ref}.md`), `SKILL.md must link references/${ref}.md`);
 });
 
-test('SKILL.md documents --feature, --tone, --duration, --formats, "150K", "Opus 5.5", "3 iterations", and all three hard gates', () => {
-  for (const needle of ['--feature', '--tone', '--duration', '--formats', '150K', 'Opus 5.5', '3 iterations']) {
+test('SKILL.md documents --feature, --tone, --duration, --formats, "150K", "Opus 5.6", "3 iterations", and all three hard gates', () => {
+  for (const needle of ['--feature', '--tone', '--duration', '--formats', '150K', 'Opus 5.6', '3 iterations']) {
     assert.ok(skill.includes(needle), `SKILL.md must mention ${needle}`);
   }
   for (const gate of [/origin gate/i, /pii_policy/, /PII scan/i]) assert.match(skill, gate);

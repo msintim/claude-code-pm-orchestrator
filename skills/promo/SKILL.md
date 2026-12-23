@@ -103,9 +103,9 @@ Presets are defaults; freeform direction ("fake Series A launch from 2016") refi
 | `cinematic` | Trailer-scale, epic claims | 4-5 scenes, big type; `dip-to-brand` |
 | `app-store` | Clean feature cards | 4-6 scenes; `slide` |
 
-## Dispatch recipe (Opus 5.5)
+## Dispatch recipe (Opus 5.6)
 
-Plan, compose and the stills check loop are model work. Run them in an **Opus 5.5** sub-agent, pinned by full model ID or through a pinned agent definition (never a floating `opus` alias), with:
+Plan, compose and the stills check loop are model work. Run them in an **Opus 5.6** sub-agent, pinned by full model ID or through a pinned agent definition (never a floating `opus` alias), with:
 
 - **Token budget 150K.** Past it, stop and report BLOCKED with what is missing.
 - **Reads only** the product repo and the yaml's staging origin. **Writes only** under `promo-output/<timestamp>/`.
